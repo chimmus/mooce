@@ -21,7 +21,6 @@ Next build the program with `cargo`:
 
 ```bash
 cd ~/mooce
-cargo build --release
 cargo install --path .
 ```
 
